@@ -1,0 +1,1 @@
+import{c as e}from"./index-BXJxeRfM.js";export{e as Rpc};

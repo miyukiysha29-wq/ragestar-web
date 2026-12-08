@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" style="background-color: var(--v2-background-bg-deep, #fafafa)">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, interactive-widget=resizes-content, viewport-fit=cover"
+    />
+    <!-- data-sm lets the MetaProvider replace this pre-load title with the app's <Title> tags. -->
+    <title data-sm>Ragestar</title>
+    <link rel="icon" type="image/x-icon" href="/icons/dev/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/dev/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" crossorigin="use-credentials" />
+    <meta name="theme-color" content="#fafafa" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta property="og:image" content="/ragestar-web/social-share.png" />
+    <meta property="twitter:image" content="/social-share.png" />
+    <script id="oc-theme-preload-script">;(function () {
+  var key = "opencode-theme-id"
+  var themeId = localStorage.getItem(key) || "owl"
+
+  var scheme = localStorage.getItem("opencode-color-scheme") || "system"
+  var isDark = scheme === "dark" || (scheme === "system" && matchMedia("(prefers-color-scheme: dark)").matches)
+  var mode = isDark ? "dark" : "light"
+
+  document.documentElement.dataset.theme = themeId
+  document.documentElement.dataset.colorScheme = mode
+  document.documentElement.style.backgroundColor = isDark ? "#0b0a10" : "#f6f4ef"
+  // The boot splash paints before any theme stylesheet exists, so it resolves its
+  // canvas from this property instead of a theme token that is not defined yet.
+  document.documentElement.style.setProperty("--oc-boot-bg", isDark ? "#0b0a10" : "#f6f4ef")
+
+  // Update theme-color meta tag to match app color scheme
+  var metas = document.querySelectorAll("meta[name='theme-color']")
+  if (metas.length > 0) metas[0].setAttribute("content", isDark ? "#0b0a10" : "#f6f4ef")
+
+  if (themeId === "owl") return
+
+  var css = localStorage.getItem("opencode-theme-css-" + mode)
+  if (css) {
+    var style = document.createElement("style")
+    style.id = "oc-theme-preload"
+    style.textContent =
+      ":root{color-scheme:" +
+      mode +
+      ";--text-mix-blend-mode:" +
+      (isDark ? "plus-lighter" : "multiply") +
+      ";" +
+      css +
+      "}"
+    document.head.appendChild(style)
+  }
+})()
+</script>
+    <script type="module" crossorigin src="/ragestar-web/_assets/index-BXJxeRfM.js"></script>
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/rolldown-runtime-hePW80VL.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/solid-DUKfQK8j.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/web-DUYGs8yw.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/helper-Cl8QTAcZ.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/dist-B39-Sqqv.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/eventListener-Cy75hKBk.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/JNCCF6MP-DH-i2nqR.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/UKTBL2JL-ChmR3d8y.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/dist-BskpD0s5.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/dist-DALZR-qv.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/LP6E37CW-Bw9NoxO0.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/store-B9AzWC_y.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/dist-CATtt_s2.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/menu-scroll-Fl2l_IkA.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/ZZYKR3VO-CNJR2Lqy.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/YFEENJN5-D3YzQRDH.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/OGE3DKII-BtXD5voA.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/SOM3K36D-DXl4Jc8z.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/select-4inkRrDI.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/dist-Axs42viT.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/uuid-DhWL7h7D.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/dialog-CYHo0ltk.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/i18n-DQADRRu9.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/encode-DO9V0ZMq.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/dist-op2gdScf.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/reduced-nsQJmDHw.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/toast-BQ8s6VPw.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/path-m0dFCAHb.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/desktop-native-D2OMi-Un.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/preload-helper-BUPnWJwc.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/language-Dw9uCnuo.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/shared-events-BRO736Wd.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/promise-Wd6OavO8.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/health-ClqJpQd9.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/core-BXqU3ikT.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/internal-BH6mLpPQ.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/gui-DanNl1-g.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/session-mention-CACczxAs.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/host-C7K4J81_.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/fuzzysort-ukaRp9PC.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/icon-C_4M8bhk.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/button-CzopOwOx.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/dialog-DOMWZKhV.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/text-input-DdB1vcWY.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/session-message-5f_PN8rJ.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/session-z5xvd4NJ.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/persistent-pty-CX_1TZGk.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/solid-DL1eUwyn.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/current-tool-state-Bz5KAwWO.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/current-4gyYkJX1.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/loop-BI4bKJ7M.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/motion-tuning-BWGaRYo_.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/icon-button-Cf2HW5zV.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/loader-SlxZmBx-.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/ragestar-D2D_h986.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/context-Cln1K3em.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/project-avatar-CNZVPnf1.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/tooltip-Oj1KdrKC.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/VI7QYH27-DlmGvqVs.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/menu-CHCg1lVv.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/keybind-BuznqaKR.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/markdown-B63I_WGw.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/builtin-Cn-9AMsG.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/switch-BAtiRDgN.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/host-apis-N5di_Qso.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/brand-CJ93niHO.js">
+    <link rel="modulepreload" crossorigin href="/ragestar-web/_assets/logo-B4fRRr_m.js">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/menu-scroll-DvCj7oVt.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/select-DU3nr_WR.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/toast-H4Zvf7UO.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/button-CUcpBpNW.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/icon-BDQzFLnz.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/dialog-BUYQZsMU.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/text-input-CcEpDKKM.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/current-Bctsudka.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/icon-button-k4-w3twm.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/loader-g3VDrgIX.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/project-avatar-CR0W8oJC.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/tooltip-CLbg2OhN.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/menu-BEJ3PKY9.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/keybind-CLxpfiUC.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/switch-DFuaInmf.css">
+    <link rel="stylesheet" crossorigin href="/ragestar-web/_assets/index-CUvlvjCE.css">
+  </head>
+  <body
+    class="antialiased overscroll-none font-(family-name:--font-family-text) text-[13px] font-[440] overflow-hidden bg-v2-background-bg-deep"
+  >
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root" class="flex flex-col h-dvh bg-v2-background-bg-deep p-px"></div>
+  </body>
+</html>
